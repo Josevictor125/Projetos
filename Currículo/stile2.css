@@ -1,0 +1,197 @@
+body{
+    background:rgb(19, 1, 83); /* Define a cor de fundo do corpo da página */
+    color:white; /* Define a cor do texto */
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; /* Define a família de fontes */
+ }
+ 
+ /* Estilo do cabeçalho */
+ h1{
+     text-align: center; /* Centraliza o texto */
+     font-size: 50px; /* Define o tamanho da fonte */
+ }
+ 
+ h2{
+     text-align: center; /* Centraliza o texto */
+     font-size: 40px; /* Define o tamanho da fonte */
+ }
+ 
+ h2.pracima{
+     margin-top: 30%; /* Adiciona uma margem superior de 30% */
+ }
+ 
+ a.esquerda{
+    margin-right: 80px; /* Adiciona uma margem direita de 80px */
+ }
+ 
+ h3.unico{
+     text-align: center; /* Centraliza o texto */
+ }
+ 
+ p{
+     font-size: 20px; /* Define o tamanho da fonte */
+     margin:20px; /* Adiciona uma margem de 20px */
+     text-align: center; /* Centraliza o texto */
+ }
+ 
+ section.lista{
+     margin-top:-10%; /* Adiciona uma margem superior negativa de 10% */
+ }
+ 
+ section{
+     place-items: center; /* Centraliza os itens */
+     align-items: center; /* Alinha os itens ao centro */
+ }
+ 
+ section a{
+     color: #666666; /* Define a cor do texto */
+     text-decoration: none; /* Remove a decoração do texto */
+     display: inline-block; /* Define o display como inline-block */
+     transition: .2s; /* Adiciona uma transição de 0.2 segundos */
+ }
+ 
+ section a:hover{
+     color: #fff; /* Define a cor do texto ao passar o mouse */
+     transform: scale(2); /* Aumenta a escala do elemento ao passar o mouse */
+ }
+ 
+ section nav ul{
+     list-style-type: none; /* Remove os marcadores da lista */
+ }
+ 
+ section nav ul li{
+     display: inline-block; /* Define o display como inline-block */
+     padding: 0 40px; /* Adiciona um padding de 0 em cima e embaixo, e 40px nas laterais */
+ }
+
+ /*Rodape*/
+ footer{
+    place-items: center; /* Centraliza os itens */
+}
+footer a{
+    color: #666666; /* Define a cor do texto */
+    text-decoration: none; /* Remove a decoração do texto */
+    display: inline-block; /* Define o display como inline-block */
+    transition: .2s; /* Adiciona uma transição de 0.2 segundos */
+}
+footer a:hover{
+    color: #fff; /* Define a cor do texto ao passar o mouse */
+    transform: scale(2); /* Aumenta a escala do elemento ao passar o mouse */
+}
+footer nav ul{
+    list-style-type: none; /* Remove os marcadores da lista */
+}
+footer nav ul li{
+    display: inline-block; /* Define o display como inline-block */
+    padding: 0 40px; /* Adiciona um padding de 0 em cima e embaixo, e 40px nas laterais */
+}
+
+
+
+ 
+ .meu-desktop{
+     background-color: #66666600; /* Define a cor de fundo com transparência */
+     font-size: 20px; /* Define o tamanho da fonte */
+     display: block; /* Define o display como block */
+ }
+ 
+ img {
+     width: 16%; /* Define a largura da imagem como 16% do elemento pai */
+     height: auto; /* Mantém a proporção da imagem */
+     display: block; /* Define o display como block */
+     margin-left: auto; /* Centraliza a imagem horizontalmente */
+     margin-right: auto; /* Centraliza a imagem horizontalmente */
+     align-items: center; /* Alinha os itens ao centro */
+     border-radius: 60px; /* Adiciona bordas arredondadas com raio de 60px */
+ }
+ 
+ /* Animações */
+ .skills{
+     width: 1000px; /* Define a largura */
+     padding: 40px; /* Adiciona um padding de 40px */
+     border-radius: 20px; /* Adiciona bordas arredondadas com raio de 20px */
+     margin-top: -100px; /* Adiciona uma margem superior negativa de 100px */
+ }
+ 
+ .skills ul{
+     list-style: none; /* Remove os marcadores da lista */
+ }
+ 
+ .skills ul li{
+     margin: 20px 0; /* Adiciona uma margem de 20px em cima e embaixo */
+ }
+ 
+ .skills .barra{
+     background-color: #ccc; /* Define a cor de fundo */
+     display: block; /* Define o display como block */
+     height: 20px; /* Define a altura */
+     border-radius: 20px; /* Adiciona bordas arredondadas com raio de 20px */
+     position: relative; /* Define a posição como relativa */
+     overflow: hidden; /* Esconde o conteúdo que ultrapassa os limites */
+     transition: .5s ease-in-out; /* Adiciona uma transição de 0.5 segundos com efeito ease-in-out */
+ }
+ 
+ .barra > span{
+     height: 20px; /* Define a altura */
+     position: absolute; /* Define a posição como absoluta */
+ }
+ 
+ .html{
+     width: 80%; /* Define a largura */
+     animation: html 3s; /* Adiciona a animação html com duração de 3 segundos */
+     background: linear-gradient(to right, #fe4701,  #fe4701); /* Define um gradiente linear */
+ }
+ 
+ .css{
+     width: 50%; /* Define a largura */
+     animation: css 3s; /* Adiciona a animação css com duração de 3 segundos */
+     background: linear-gradient(to right, #0177fe, #0066ff); /* Define um gradiente linear */
+ }
+ 
+ .javascript{
+     width: 40%; /* Define a largura */
+     animation: javascript 3s; /* Adiciona a animação javascript com duração de 3 segundos */
+     background: linear-gradient(to right, #fee501, #ffc400); /* Define um gradiente linear */
+ }
+ 
+ .php{
+     width: 40%; /* Define a largura */
+     animation: php 3s; /* Adiciona a animação php com duração de 3 segundos */
+     background: linear-gradient(to right, #0105fe, #1900ffe3); /* Define um gradiente linear */
+ }
+ 
+ @keyframes html {
+     0%{
+         width: 0%; /* Define a largura inicial */
+     }
+     100%{
+         width: 80%; /* Define a largura final */
+     }
+ }
+ 
+ @keyframes css {
+     0%{
+         width: 0%; /* Define a largura inicial */
+     }
+     100%{
+         width: 50%; /* Define a largura final */
+     }
+ }
+ 
+ @keyframes javascript {
+     0%{
+         width: 0%; /* Define a largura inicial */
+     }
+     100%{
+         width: 40%; /* Define a largura final */
+     }
+ }
+ 
+ @keyframes php {
+     0%{
+         width: 0%; /* Define a largura inicial */
+     }
+     100%{
+         width: 40%; /* Define a largura final */
+     }
+ }
+ 

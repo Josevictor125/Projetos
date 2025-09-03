@@ -1,0 +1,172 @@
+
+body{
+   background:rgb(19, 1, 83);
+   color:white;
+   font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+   
+}
+/* Estilo do babeçalho*/
+
+h1{
+    text-align: center;
+    font-size: 50px;
+}
+
+h2{
+    text-align: center;
+    font-size: 40px;
+
+}
+h2.pracima{
+    margin-top: 30%;
+}
+a.esquerda{
+   margin-right: 80px;
+}
+
+h3.unico{
+    text-align: center;
+}
+p{
+   
+    font-size: 20px;
+    margin:20px;
+    text-align: center;
+}
+section.lista{
+    margin-top:-10%;
+}
+section{
+    place-items: center;
+    align-items: center;
+    
+
+}
+section a{
+    color: #666666;
+    text-decoration: none;
+    display: inline-block;
+    transition: .2s;
+    
+}
+section a:hover{
+    color: #fff;
+    transform: scale(2);
+}
+section nav ul{
+    list-style-type: none;
+}
+section nav ul li{
+    display: inline-block;
+    padding: 0 40px;
+
+    
+}
+.meu-desktop{
+    background-color: #66666600;
+    font-size: 20px;
+    display: block;
+    
+    
+
+}
+img {
+    width: 16%; 
+    height: auto; 
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    align-items: center;
+    border-radius: 60px;
+    
+  }
+  
+    
+/*animações*/
+.skills{
+    width: 1000px;
+    padding: 40px;
+    border-radius: 20px;
+    margin-top: -100px;
+   
+   
+}
+
+.skills ul{
+    list-style: none;
+}
+.skills ul li{
+    margin: 20px 0;
+}
+.skills .barra{
+    background-color: #ccc;
+    display: block;
+    height: 20px;
+    border-radius: 20px;
+    position: relative;
+    overflow: hidden;
+    transition: .5s ease-in-out;
+   
+}
+.barra > span{
+    height: 20px;
+    
+    position: absolute;
+    
+}
+.html{
+    width: 80%;
+    animation: html 3s;
+    background: linear-gradient(to right, #fe4701,  #fe4701);
+
+}
+.css{
+    width: 50%;
+    animation: css 3s;
+    background: linear-gradient(to right, #0177fe, #0066ff);
+}
+.javascript{
+    width: 40%;
+    animation: javascript 3s;
+    background: linear-gradient(to right, #fee501, #ffc400);
+}
+.php{
+    width: 40%;
+    animation: php 3s;
+    background: linear-gradient(to right, #0105fe, #1900ffe3);
+}
+@keyframes html {
+    0%{
+        width: 0%;
+    }
+    100%{
+     width: 80%;
+    }
+    
+}
+@keyframes css {
+    0%{
+        width: 0%;
+    }
+    100%{
+        width: 50%;
+    }
+    
+}
+@keyframes javascript {
+    0%{
+        width: 0%;
+    }
+    100%{
+         width: 40%;
+    }
+    
+}
+@keyframes php {
+    0%{
+        width: 0%;
+    }
+    100%{
+        width: 40%;
+    }
+}

@@ -1,0 +1,92 @@
+/* Define o estilo global do corpo da página */
+body{
+    font-family: Arial, Helvetica, sans-serif;  /* Define a fonte padrão como Arial, Helvetica ou sans-serif */
+    background-image: linear-gradient(to right, rgb(20,147,220), rgb(17,54,71));  /* Aplica um gradiente de fundo do azul claro para o azul escuro */
+}
+
+/* Estilo para o container de conteúdo */
+.box{
+    color: wheat;  /* Define a cor do texto para "wheat" (amarelo claro) */
+    position: absolute;  /* Posiciona o elemento de forma absoluta na tela */
+    top: 50%;  /* Alinha verticalmente o elemento no centro da tela */
+    left: 50%;  /* Alinha horizontalmente o elemento no centro da tela */
+    transform: translate(-50%, -50%);  /* Ajusta a posição para garantir que o elemento esteja exatamente no centro */
+    background-color: rgba(0, 0, 0, 0.6);  /* Fundo semitransparente preto */
+    padding: 15px;  /* Adiciona 15px de preenchimento dentro do box */
+    border-radius: 15px;  /* Arredonda os cantos do box */
+    width: 20%;  /* Define a largura do box como 20% da largura da tela */
+}
+
+/* Estilo para o campo de formulário (fieldset) */
+fieldset{
+    border: 3px solid dodgerblue;  /* Adiciona uma borda de 3px de cor "dodgerblue" ao redor do fieldset */
+}
+
+/* Estilo para a legenda do campo de formulário (legend) */
+legend{
+    border: 1px solid dodgerblue;  /* Define uma borda fina de cor "dodgerblue" ao redor da legenda */
+    padding: 10px;  /* Adiciona 10px de preenchimento ao redor da legenda */
+    text-align: center;  /* Alinha o texto da legenda ao centro */
+    background-color: dodgerblue;  /* Aplica o fundo azul "dodgerblue" */
+    border-radius: 8px;  /* Arredonda os cantos da legenda */
+}
+
+/* Estilo para o container do input */
+.inputbox{
+    position: relative;  /* Define a posição relativa para o input */
+}
+
+/* Estilo para os campos de input (como nome, email, etc.) */
+.inputUser{
+    background: none;  /* Remove o fundo do input */
+    border: none;  /* Remove a borda do input */
+    border-bottom: 1px solid white;  /* Aplica uma borda inferior branca ao input */
+    outline: none;  /* Remove o contorno do input quando ele é selecionado */
+    color: white;  /* Define a cor do texto como branco */
+    font-size: 15px;  /* Define o tamanho da fonte como 15px */
+    width: 100%;  /* O input ocupa toda a largura disponível */
+    letter-spacing: 2px;  /* Aumenta o espaçamento entre as letras */
+}
+
+/* Estilo para o label do input */
+.labelInput{
+    position: absolute;  /* Posiciona o label de forma absoluta dentro do input */
+    top: 0px;  /* Coloca o label no topo do input */
+    left: 0px;  /* Alinha o label à esquerda do input */
+    pointer-events: none;  /* Desabilita a interação com o label (não pode ser clicado) */
+    transition: .5s;  /* Aplica uma transição suave de 0.5 segundos para a animação */
+}
+
+/* Quando o input recebe foco ou o valor é válido, o label sobe e muda de cor */
+.inputUser:focus ~ .labelInput,
+.inputUser:valid ~ .labelInput{
+    top: -20px;  /* Move o label para cima */
+    font-size: 12px;  /* Diminui o tamanho da fonte do label */
+    color: dodgerblue;  /* Muda a cor do label para "dodgerblue" */
+}
+
+/* Estilo para o campo de data de nascimento */
+#data_nascimento{
+    border: none;  /* Remove a borda */
+    padding: 8px;  /* Adiciona 8px de preenchimento */
+    border-radius: 10px;  /* Arredonda os cantos */
+    outline: none;  /* Remove o contorno quando o campo é selecionado */
+    font-size: 15px;  /* Define o tamanho da fonte */
+}
+
+/* Estilo para o botão de envio */
+#submit{
+    background-image: linear-gradient(to right, rgb(0, 92, 197), rgb(90, 20, 220));  /* Aplica um gradiente de fundo no botão do azul para o roxo */
+    width: 100%;  /* O botão ocupa toda a largura disponível */
+    border: none;  /* Remove a borda do botão */
+    padding: 15px;  /* Adiciona 15px de preenchimento dentro do botão */
+    color: white;  /* Define a cor do texto no botão como branco */
+    font-size: 15px;  /* Define o tamanho da fonte no botão */
+    cursor: pointer;  /* Muda o cursor para uma mãozinha quando passa por cima do botão */
+    border-radius: 10px;  /* Arredonda os cantos do botão */
+}
+
+/* Estilo para o botão de envio quando é hover (passa o mouse por cima) */
+#submit:hover{
+    background-image: linear-gradient(to right, rgb(0, 80, 172), rgb(80, 19, 195));  /* Aplica um gradiente diferente no botão quando o mouse passa sobre ele */
+}
